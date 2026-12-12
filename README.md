@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Andisheh 👋
 
-<!--
-**andishehmahmoodi/andishehmahmoodi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student at **Politecnico di Torino** · Turin, Italy  
+From dental school to code: now I turn tricky Python concepts into short animated "detective cases".
 
-Here are some ideas to get you started:
+### 🎬 Pip & Ref: Coding Mysteries
+An animated Python series built with **Manim** + Python.
+- ▶️ YouTube: [@PipAndRef](https://www.youtube.com/@PipAndRef)
+- 📄 Free cheat sheet: [Python Variables & References](https://pipref.gumroad.com/l/python-references-cheatsheet)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tools I use
+Python · Manim · Git & GitHub · Automation (Zapier) · AI tools · Web scraping
+
+### 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/andisheh-mahmoodi) · [YouTube](https://www.youtube.com/@PipAndRef)
